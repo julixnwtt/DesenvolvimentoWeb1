@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <title>Cadastro | ServiçosJá</title>
+  <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/custom.css"/>
+
+</head>
+<body>
+<nav id="siteNav" class="navbar navbar-expand-lg bg-white border-bottom sticky-top transition-nav">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Serviços<span class="text-primary">Já</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="como-funciona.html">Como funciona</a></li>
+        <li class="nav-item"><a class="nav-link" href="categorias.html">Categorias</a></li>
+        <li class="nav-item"><a class="nav-link" href="resultados.html">Profissionais</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-outline-secondary" href="cadastro.html">Cadastre-se</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-lg-2" href="cadastro.html#prestador">Sou Prestador</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-5">
+  <h1 class="mb-2 reveal">Crie sua conta</h1>
+  <p class="text-secondary reveal-delay-1">Escolha seu perfil para começar.</p>
+
+  <ul class="nav nav-tabs reveal" id="tabsCadastro" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="tab-prestador" data-bs-toggle="tab" data-bs-target="#pane-prestador" type="button" role="tab">Sou Prestador(a)</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab-cliente" data-bs-toggle="tab" data-bs-target="#pane-cliente" type="button" role="tab">Sou Cliente</button>
+    </li>
+  </ul>
+  <div class="tab-content border border-top-0 rounded-bottom p-3 p-md-4 shadow-sm bg-white" id="conteudoTabs">
+    <div class="tab-pane fade show active" id="pane-prestador" role="tabpanel" aria-labelledby="tab-prestador">
+      <form class="row g-3" onsubmit="event.preventDefault(); showToast('Perfil criado! (protótipo)'); window.location.href='perfil.html'">
+        <div class="col-md-6">
+          <label class="form-label">Nome completo</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">E-mail</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">WhatsApp (com DDD)</label>
+          <input type="tel" class="form-control" placeholder="55 11 90000-0000" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Cidade</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Categoria principal</label>
+          <select class="form-select" required>
+            <option>Diarista</option><option>Babá</option><option>Jardinagem</option><option>Eletricista</option><option>Encanador</option><option>Pet sitter</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Faixa de preço (R$)</label>
+          <input type="text" class="form-control" placeholder="Ex.: 25/h ou 180/dia">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Descrição</label>
+          <textarea class="form-control" rows="4" placeholder="Conte sobre sua experiência, certificados, áreas de atendimento..."></textarea>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lgpd-prestador" required>
+            <label class="form-check-label" for="lgpd-prestador">Concordo com os Termos e a Política de Privacidade (LGPD)</label>
+          </div>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-primary" type="submit">Criar perfil</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="tab-pane fade" id="pane-cliente" role="tabpanel" aria-labelledby="tab-cliente">
+      <form class="row g-3" onsubmit="event.preventDefault(); showToast('Conta cliente criada! (protótipo)'); window.location.href='index.html'">
+        <div class="col-md-6">
+          <label class="form-label">Nome</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">E-mail</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lgpd-cliente" required>
+            <label class="form-check-label" for="lgpd-cliente">Concordo com os Termos e a Política de Privacidade (LGPD)</label>
+          </div>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-success" type="submit">Criar conta</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="alert alert-warning mt-3 mb-0" role="alert">
+    <i class="bi bi-info-circle"></i> Protótipo: os formulários não enviam dados reais.
+  </div>
+</main>
+<footer class="border-top bg-white mt-5 py-4 small text-secondary">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="h5 fw-bold">Serviços<span class="text-primary">Já</span></div>
+        <p class="mb-0">Conectamos clientes e prestadores com transparência e segurança.</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Empresa</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="sobre.html" class="link-secondary link-underline-opacity-0">Sobre</a></li>
+          <li><a href="contato.html" class="link-secondary link-underline-opacity-0">Contato</a></li>
+          <li><a href="carreiras.html" class="link-secondary link-underline-opacity-0">Carreiras</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Ajuda</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="ajuda.html" class="link-secondary link-underline-opacity-0">Central de ajuda</a></li>
+          <li><a href="ajuda.html#seguranca" class="link-secondary link-underline-opacity-0">Dicas de segurança</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Legal</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="termos.html" class="link-secondary link-underline-opacity-0">Termos</a></li>
+          <li><a href="privacidade.html" class="link-secondary link-underline-opacity-0">Privacidade (LGPD)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <button id="btnTop" class="btn btn-primary rounded-circle shadow back-to-top" type="button" aria-label="Voltar ao topo"><i class="bi bi-arrow-up"></i></button>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

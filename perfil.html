@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <title>Perfil — Mariana Souza | ServiçosJá</title>
+  <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/custom.css"/>
+
+</head>
+<body>
+<nav id="siteNav" class="navbar navbar-expand-lg bg-white border-bottom sticky-top transition-nav">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Serviços<span class="text-primary">Já</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="como-funciona.html">Como funciona</a></li>
+        <li class="nav-item"><a class="nav-link" href="categorias.html">Categorias</a></li>
+        <li class="nav-item"><a class="nav-link" href="resultados.html">Profissionais</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-outline-secondary" href="cadastro.html">Cadastre-se</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-lg-2" href="cadastro.html#prestador">Sou Prestador</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-5">
+  <div class="p-3 p-md-4 bg-white border rounded-4 d-flex gap-3 align-items-center shadow-sm reveal">
+    <img loading="lazy" class="rounded-4 object-fit-cover" style="width:96px;height:96px" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=240&auto=format&fit=crop" alt="Foto do perfil">
+    <div>
+      <h1 class="h3 m-0">Mariana Souza <span class="badge text-bg-light border align-middle">Verificado</span> <span class="badge text-bg-light border align-middle">Top Avaliadora</span></h1>
+      <div class="small text-secondary">Curitiba, PR • Babá</div>
+      <div class="d-flex align-items-center gap-1 text-warning small my-1">
+        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        <span class="text-secondary">4.9 (210 avaliações)</span>
+      </div>
+      <div class="d-flex flex-wrap gap-1">
+        <span class="badge rounded-pill text-bg-light border">Primeiros socorros</span>
+        <span class="badge rounded-pill text-bg-light border">Noturno</span>
+        <span class="badge rounded-pill text-bg-light border">Infantil 0–3</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mt-1">
+    <div class="col-lg-8">
+      <section class="card shadow-sm mb-3 reveal">
+        <div class="card-body">
+          <h2 class="h5">Sobre</h2>
+          <p class="text-secondary mb-0">Tenho 6 anos de experiência como babá, com referências e curso de primeiros socorros. Atendo Curitiba e região, inclusive plantões noturnos.</p>
+        </div>
+      </section>
+
+      <section class="card shadow-sm mb-3 reveal">
+        <div class="card-body">
+          <h2 class="h5">Serviços & Preços</h2>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill text-bg-light border">Babá (hora) — <strong>R$ 25</strong></span>
+            <span class="badge rounded-pill text-bg-light border">Plantão noturno — <strong>R$ 220</strong></span>
+            <span class="badge rounded-pill text-bg-light border">Apoio escolar — <strong>R$ 40/h</strong></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card shadow-sm mb-3 reveal">
+        <div class="card-body">
+          <h2 class="h5">Disponibilidade</h2>
+          <p class="small text-secondary">Agenda indicativa. Consulte para confirmar.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill text-bg-light border">Seg</span>
+            <span class="badge rounded-pill text-bg-light border">Ter</span>
+            <span class="badge rounded-pill text-bg-light border">Qua</span>
+            <span class="badge rounded-pill text-bg-light border">Qui</span>
+            <span class="badge rounded-pill text-bg-light border">Sex</span>
+            <span class="badge rounded-pill text-bg-light border">Sáb (noite)</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card shadow-sm mb-3 reveal">
+        <div class="card-body">
+          <h2 class="h5">Avaliações</h2>
+          <div class="border rounded-3 p-3 mb-3">
+            <strong>Carla M.</strong>
+            <div class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p class="mb-0">Muito responsável e carinhosa.</p>
+          </div>
+
+          <form class="row g-3" onsubmit="event.preventDefault(); showToast('Avaliação enviada! Obrigado.'); this.reset();">
+            <h3 class="h6">Deixe sua avaliação</h3>
+            <div class="col-md-6">
+              <label class="form-label">Seu nome</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Nota (1 a 5)</label>
+              <input type="number" class="form-control" min="1" max="5" value="5" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Comentário</label>
+              <textarea class="form-control" rows="3" placeholder="Conte como foi sua experiência"></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-primary" type="submit">Enviar avaliação</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <aside class="col-lg-4">
+      <div class="card shadow-sm position-sticky reveal" style="top:90px">
+        <div class="card-body">
+          <h3 class="h6">Contato</h3>
+          <div class="d-grid gap-2">
+            <a class="btn btn-success" target="_blank" rel="noopener" href="https://wa.me/5541999999999?text=Ol%C3%A1%2C+vi+seu+perfil+no+Servi%C3%A7osJ%C3%A1%21"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            <a class="btn btn-outline-secondary" href="mailto:mariana@example.com"><i class="bi bi-envelope"></i> E-mail</a>
+            <a class="btn btn-primary" href="#"><i class="bi bi-currency-dollar"></i> Solicitar orçamento</a>
+          </div>
+          <p class="small text-secondary mt-3 mb-0">Ao contactar, você concorda com nossos <a href="termos.html">Termos</a> e <a href="privacidade.html">Privacidade</a>.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="toastGeneric" class="toast align-items-center text-bg-primary border-0" role="status" aria-live="polite" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">Ação concluída</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+
+<footer class="border-top bg-white mt-5 py-4 small text-secondary">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="h5 fw-bold">Serviços<span class="text-primary">Já</span></div>
+        <p class="mb-0">Conectamos clientes e prestadores com transparência e segurança.</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Empresa</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="sobre.html" class="link-secondary link-underline-opacity-0">Sobre</a></li>
+          <li><a href="contato.html" class="link-secondary link-underline-opacity-0">Contato</a></li>
+          <li><a href="carreiras.html" class="link-secondary link-underline-opacity-0">Carreiras</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Ajuda</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="ajuda.html" class="link-secondary link-underline-opacity-0">Central de ajuda</a></li>
+          <li><a href="ajuda.html#seguranca" class="link-secondary link-underline-opacity-0">Dicas de segurança</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="fw-semibold text-dark">Legal</div>
+        <ul class="list-unstyled mb-0">
+          <li><a href="termos.html" class="link-secondary link-underline-opacity-0">Termos</a></li>
+          <li><a href="privacidade.html" class="link-secondary link-underline-opacity-0">Privacidade (LGPD)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <button id="btnTop" class="btn btn-primary rounded-circle shadow back-to-top" type="button" aria-label="Voltar ao topo"><i class="bi bi-arrow-up"></i></button>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
